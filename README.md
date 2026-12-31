@@ -4,10 +4,12 @@
 
 Building sovereign local-first infrastructure, ambient AI runtimes, and composable developer tooling.
 
-- Website: [kpihx-labs.com](https://kpihx-labs.com) · [kpihx-labs.com/kpihx](https://kpihx-labs.com/kpihx)
-- Design System: [ui.kpihx-labs.com](https://ui.kpihx-labs.com)
-- Knowledge & Notes: [science.kpihx-labs.com](https://science.kpihx-labs.com) · [tech.kpihx-labs.com](https://tech.kpihx-labs.com)
-- Organizations: [GitHub `@kpihx-labs`](https://github.com/kpihx-labs) · [GitLab `kpihx-labs`](https://gitlab.com/kpihx-labs)
+### Links & Footprint
+
+- **Web & Labs:** [kpihx-labs.com](https://kpihx-labs.com) · [Portfolio `/kpihx`](https://kpihx-labs.com/kpihx) · [π-ui Studio](https://ui.kpihx-labs.com) · [ScienCurious](https://science.kpihx-labs.com) · [TechSkills](https://tech.kpihx-labs.com)
+- **Code & Orgs:** [GitHub `@KpihX`](https://github.com/KpihX) · [GitHub `@kpihx-labs`](https://github.com/kpihx-labs) · [GitLab `kpihx`](https://gitlab.com/kpihx) · [GitLab `kpihx-labs`](https://gitlab.com/kpihx-labs)
+- **Package Registries:** [PyPI `KpihX`](https://pypi.org/user/KpihX/) · [npm `~kpihx`](https://www.npmjs.com/~kpihx) · [crates.io `KpihX`](https://crates.io/users/KpihX)
+- **AI, Science & Network:** [LinkedIn](https://www.linkedin.com/in/ivann-kamdem/) · [Kaggle](https://www.kaggle.com/ivannkamdem) · [Hugging Face](https://huggingface.co/KpihX)
 
 ---
 
@@ -18,14 +20,16 @@ Building sovereign local-first infrastructure, ambient AI runtimes, and composab
 ![Python](https://img.shields.io/badge/Python-141416?style=flat-square&logo=python&logoColor=E0A050)
 ![TypeScript](https://img.shields.io/badge/TypeScript-141416?style=flat-square&logo=typescript&logoColor=3178C6)
 ![Rust](https://img.shields.io/badge/Rust-141416?style=flat-square&logo=rust&logoColor=FFFFFF)
-![C++](https://img.shields.io/badge/C%2B%2B-141416?style=flat-square&logo=cplusplus&logoColor=00599C)
-![Go](https://img.shields.io/badge/Go-141416?style=flat-square&logo=go&logoColor=00ADD8)
+![C](https://img.shields.io/badge/C-141416?style=flat-square&logo=c&logoColor=A8B9CC)
+![Java](https://img.shields.io/badge/Java-141416?style=flat-square&logo=openjdk&logoColor=ED8B00)
 ![Bash](https://img.shields.io/badge/Bash%20%2F%20Zsh-141416?style=flat-square&logo=gnubash&logoColor=4EAA25)
+![SQL](https://img.shields.io/badge/SQL-141416?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![LaTeX](https://img.shields.io/badge/LaTeX-141416?style=flat-square&logo=latex&logoColor=008080)
 
 **AI & Scientific Computing**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-141416?style=flat-square&logo=pytorch&logoColor=EE4C2C)
+![JAX](https://img.shields.io/badge/JAX-141416?style=flat-square&logo=google&logoColor=9C27B0)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-141416?style=flat-square&logo=huggingface&logoColor=FFD21E)
 ![OpenVINO](https://img.shields.io/badge/OpenVINO-141416?style=flat-square&logo=intel&logoColor=0071C5)
 ![NumPy](https://img.shields.io/badge/NumPy-141416?style=flat-square&logo=numpy&logoColor=4DABCF)
@@ -48,9 +52,10 @@ Building sovereign local-first infrastructure, ambient AI runtimes, and composab
 | Project | Scope | Links |
 |---|---|---|
 | **Fluid** | P2P Docker Compose meta-placement & edge resilience | [GitHub](https://github.com/kpihx-labs/fluid) · [GitLab](https://gitlab.com/kpihx-labs/fluid) · [fluid-board](https://github.com/kpihx-labs/fluid-board) |
-| **π-ui** | Sovereign dual-theme design system (Obsidienne / Brume) | [GitHub](https://github.com/kpihx-labs/pi-ui) · [npm `@kpihx/pi-ui`](https://www.npmjs.com/package/@kpihx/pi-ui) |
+| **π-ui** | Sovereign dual-theme design system (Obsidienne / Brume) | [GitHub](https://github.com/kpihx-labs/pi-ui) · [Live](https://ui.kpihx-labs.com) · [npm `@kpihx/pi-ui`](https://www.npmjs.com/package/@kpihx/pi-ui) |
 | **browser-proxy** | Sovereign JSON-RPC Chromium/Edge automation daemon | [GitHub](https://github.com/kpihx-labs/browser-proxy) · [GitLab](https://gitlab.com/kpihx-labs/browser-proxy) |
 | **OpenCode Ecosystem** | Plugins, hooks, tmux, voice & web-stream tooling | [opencode-web-stream](https://github.com/kpihx-labs/opencode-web-stream) · [npm `@kpihx/*`](https://www.npmjs.com/~kpihx) |
+| **latex-to-unicode** | Fast Rust LaTeX-to-Unicode engine + FFI bindings | [GitHub](https://github.com/kpihx-labs/latex-to-unicode) · [crates.io](https://crates.io/users/KpihX) |
 | **Research & Academic** | Neural ODEs, ScienCurious, Lab & X24 projects | [neural-ode](https://github.com/KpihX/neural-ode) · [sciencurious](https://github.com/KpihX/sciencurious) · [lab](https://github.com/KpihX/lab) |
 | **Hackathons & AI** | Sapient AI, Stock AI, k-ais | [sapient-ai](https://github.com/KpihX/sapient-ai) · [stock-ai](https://github.com/KpihX/stock-ai) · [k-ais](https://github.com/KpihX/k-ais) |
 
